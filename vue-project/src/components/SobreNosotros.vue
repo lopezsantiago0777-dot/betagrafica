@@ -1,1479 +1,769 @@
 <template>
-  <section class="about" id="about">
-    <div class="diamond-grid-bright-background" aria-hidden="true"></div>
-
-    <div class="container">
-      <h2 class="heading"><span>Sobre</span> Nosotros...</h2>
-
-      <div class="row">
-        <div class="content">
-          <p>Arrancamos en el año 2000 con el fin de crear una empresa gráfica de identificación de vehículos local, pero decidimos salir de la ciudad para comenzar a crecer y nos contactamos con la carrocera Valle SA de Córdoba, propiedad de Ricardo y Omar Valle, dos personas a las cuales le debemos el logro del éxito que tiene Beta hoy.</p>
-          <p>Con ellos venimos transitando juntos en estos 20 años. Nos consolidamos como una de las empresas líderes de identificación vehicular del país.</p>
-        </div>
-        <div class="image">
-          <img src="/imagenes/imagen1.jpg" alt="Instalaciones Beta" />
-        </div>
+  <main class="totem-page">
+    <div class="page-shell">
+      <div class="page-topline">
+        <span class="chapter-label"><i></i> BETA GRÁFICA / SOLUCIONES DIGITALES</span>
+        <span class="topline-index">01 — TÓTEMS FULL LED</span>
       </div>
 
-      <div class="row">
-        <div class="content">
-          <p>Somos una empresa que se encarga de la identificación gráfica de los vehículos de sanidad y seguridad de todo el país. Patrulleros y ambulancias de Córdoba, Salta, Jujuy, Santa Fe, Buenos Aires, Mendoza, San Juan, San Luis, Río Negro y Santa Cruz; la Policía Federal, Gendarmería Nacional y más, son alistados antes de salir a las calles por oriundos de nuestra ciudad.</p>
-          <p>En nuestros comienzos se nos presentó una oportunidad de licitación de 700 vehículos para la Provincia de Córdoba. Eso fue el punto de lanzamiento que marcó un antes y un después en nuestra empresa. Con una mínima estructura tuvimos que encarar el proyecto de esa magnitud. Desde allí creímos más en nosotros, que podíamos ir por más y fuimos por ello.</p>
-          <p>Al poco tiempo tuvimos que atravesar una crisis, como la del 2001 en nuestro país, que nos generó incertidumbre, pero fue breve porque en el 2003 logramos llegar a otros proyectos importantes como el del Ministerio de Salud de la Nación.</p>
-          <p>Desde el mismísimo Ministerio de Salud de la Nación, pasando por vehículos oficiales y llegando hasta empresas locales como Ucemed; todo sale de San Francisco, se imprime en nuestra ciudad y desde estas latitudes recorre caminos a lo largo y a lo ancho de nuestro país y Latinoamérica.</p>
-          <p>"Con nuestra experiencia a lo largo de los años, supimos cómo optimizar el tiempo de trabajo en cada unidad. Tenemos una línea de montaje especial con un promedio de ploteado estándar de 20 minutos por unidad. Eso nos hace una producción de 3 unidades por hora y 36 unidades diarias."</p>
+      <section class="intro-section" aria-labelledby="page-title">
+        <div class="intro-copy">
+          <p class="eyebrow">DESARROLLO</p>
+          <h1 id="page-title">Una nueva forma <span>de comunicar</span></h1>
+          <p>
+            En Beta Gráfica incorporamos tótems digitales Full LED, una solución tecnológica e innovadora que amplía
+            las posibilidades de comunicación y exhibición de contenidos.
+          </p>
+          <p>
+            Gracias a su pantalla táctil y conectividad, permiten presentar información, mostrar productos, promocionar
+            servicios e interactuar con el público. Su versatilidad los convierte en una herramienta útil para distintos
+            sectores, como comercios, empresas, instituciones, espacios gastronómicos, centros de atención y eventos.
+          </p>
+          <p>
+            Una propuesta novedosa que combina tecnología, funcionalidad e innovación para transformar la manera de comunicar.
+          </p>
         </div>
-        <div class="image">
-          <img src="/imagenes/impresiones.jpg" alt="Línea de producción Beta" />
+        <div class="intro-visual">
+          <img
+            src="/imagenes/totem1.jpeg"
+            alt="Tótem digital Full LED de Beta Gráfica"
+            fetchpriority="high"
+          />
+          <span class="visual-caption">TECNOLOGÍA INTERACTIVA <b>01 / 05</b></span>
+          <span class="visual-mark" aria-hidden="true">BG</span>
         </div>
+      </section>
+
+      <section class="quote-band" aria-label="Frase destacada">
+        <div class="quote-copy">
+          <p>«Una herramienta, múltiples posibilidades. Tecnología interactiva para comunicar, informar y conectar».</p>
+        </div>
+        <span class="quote-rule" aria-hidden="true"></span>
+      </section>
+
+      <section class="specs-section" aria-labelledby="specs-title">
+        <div class="section-heading">
+          <span class="section-index">01 / EQUIPAMIENTO</span>
+          <h2 id="specs-title">Características <span>técnicas</span></h2>
+        </div>
+        <div class="specs-card">
+          <div class="specs-feature">
+            <span class="specs-label">PANTALLA INTERACTIVA</span>
+            <h3>Tótem digital Full LED <span>de 43 pulgadas</span></h3>
+          </div>
+          <div class="specs-details">
+            <h3>Equipamiento y conectividad</h3>
+            <dl>
+              <div><dt>Sistema operativo</dt><dd>Android 13</dd></div>
+              <div><dt>Pantalla</dt><dd>Full LED de 43"</dd></div>
+              <div><dt>Tecnología</dt><dd>Touch</dd></div>
+              <div><dt>Procesador</dt><dd>527</dd></div>
+              <div><dt>Memoria RAM</dt><dd>4 GB</dd></div>
+              <div><dt>Almacenamiento interno</dt><dd>32 GB</dd></div>
+              <div><dt>Conectividad</dt><dd>Wi-Fi</dd></div>
+              <div><dt>Entradas</dt><dd>HDMI y USB</dd></div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section class="applications-section" aria-labelledby="applications-title">
+        <div class="section-heading">
+          <span class="section-index">02 / POSIBILIDADES</span>
+          <h2 id="applications-title">Una solución, <span>múltiples aplicaciones</span></h2>
+        </div>
+        <div class="applications-grid">
+          <article class="application-card">
+            <span class="application-number">01</span>
+            <h3>Comercios y locales</h3>
+            <p>Exhibición de productos, promociones, ofertas y catálogos digitales.</p>
+          </article>
+          <article class="application-card">
+            <span class="application-number">02</span>
+            <h3>Gastronomía</h3>
+            <p>Menús digitales, promociones y presentación de productos.</p>
+          </article>
+          <article class="application-card">
+            <span class="application-number">03</span>
+            <h3>Empresas y oficinas</h3>
+            <p>Comunicación institucional, información y recepción de visitantes.</p>
+          </article>
+          <article class="application-card">
+            <span class="application-number">04</span>
+            <h3>Instituciones y centros de atención</h3>
+            <p>Orientación al público, información de servicios y consultas interactivas.</p>
+          </article>
+          <article class="application-card">
+            <span class="application-number">05</span>
+            <h3>Hoteles y espacios turísticos</h3>
+            <p>Información para visitantes, servicios disponibles y recomendaciones.</p>
+          </article>
+          <article class="application-card">
+            <span class="application-number">06</span>
+            <h3>Eventos y exposiciones</h3>
+            <p>Presentación de marcas, difusión de contenidos e interacción con los asistentes.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="gallery-section" aria-labelledby="gallery-title">
+        <div class="section-heading gallery-heading">
+          <div>
+            <span class="section-index">03 / EN IMÁGENES</span>
+            <h2 id="gallery-title">Conocé <span>el tótem</span></h2>
+          </div>
+          <p>Diseñado para captar la atención y acercar tus contenidos a cada persona.</p>
+        </div>
+        <div class="image-gallery">
+          <figure v-for="image in images" :key="image.src" class="gallery-image">
+            <img :src="image.src" :alt="image.alt" loading="lazy" decoding="async" />
+            <figcaption><span>{{ image.label }}</span><span>FULL LED / 43"</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="video-section" aria-labelledby="video-title">
+        <div class="section-heading">
+          <span class="section-index">04 / EN MOVIMIENTO</span>
+          <h2 id="video-title">Tecnología para <span>interactuar</span></h2>
+        </div>
+        <div class="video-grid">
+          <article v-for="video in videos" :key="video.src" class="video-card">
+            <video autoplay muted controls loop playsinline preload="metadata" :poster="video.poster">
+              <source :src="video.src" type="video/mp4" />
+              Tu navegador no soporta la reproducción de video.
+            </video>
+            <h3>{{ video.title }}</h3>
+          </article>
+        </div>
+      </section>
+
+      <div class="page-footer">
+        <span>BETA GRÁFICA</span>
+        <span>COMUNICAR · INFORMAR · CONECTAR</span>
       </div>
     </div>
-
-    <section class="video">
-      <h2>¡Descubre Nuestro Trabajo!</h2>
-      <div class="video-wrapper">
-        <video controls autoplay loop muted poster="/imagenes/betalogo.png">
-          <source src="/imagenes/videobeta.mp4" type="video/mp4" />
-          Tu navegador no soporta elementos de video.
-        </video>
-      </div>
-    </section>
-  </section>
-
+  </main>
   <SiteFooter />
-  <a 
-    href="https://wa.me/5493564652137"
-    target="_blank" 
-    class="whatsapp-floating-btn" 
-    aria-label="Contactar por WhatsApp"
-  >
-    <div class="pulse-ring"></div>
-    <svg viewBox="0 0 24 24" class="whatsapp-icon">
-      <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.713-1.455L0 24zm6.59-4.846c1.66.986 3.292 1.493 4.741 1.494 5.428 0 9.847-4.41 9.849-9.836.001-2.628-1.02-5.1-2.877-6.96C16.444 1.98 13.974 1.57 12.008 1.57c-5.43 0-9.85 4.41-9.852 9.837-.001 1.812.487 3.591 1.411 5.17l-.953 3.478 3.533-.925zM17.467 14.3c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
-    </svg>
-  </a>
 </template>
 
+<script setup lang="ts">
+const images = [
+  { src: '/imagenes/totem1.jpeg', alt: 'Vista frontal del tótem digital Full LED', label: 'TÓTEM ' },
+  { src: '/imagenes/totem2.jpeg', alt: 'Tótem digital Full LED en detalle', label: 'TÓTEM ' },
+  { src: '/imagenes/totem3.jpeg', alt: 'Tótem digital interactivo', label: 'TÓTEM ' },
+  { src: '/imagenes/totem4.jpeg', alt: 'Pantalla táctil del tótem digital', label: 'TÓTEM ' },
+  { src: '/imagenes/totem5.jpeg', alt: 'Tótem digital Full LED en su entorno', label: 'TÓTEM ' }
+]
+
+const videos = [
+  { src: '/imagenes/totemvideo.mp4', poster: '/imagenes/totem1.jpeg', title: 'Tótem digital' },
+  { src: '/imagenes/videototem2.mp4', poster: '/imagenes/totem4.jpeg', title: 'Tótem digital' }
+]
+</script>
+
 <style scoped>
-
-/* =========================================================
-   BETA GRÁFICA — ABOUT / NOSOTROS
-   Diseño editorial + geométrico + tecnológico
-   ========================================================= */
-
-.about {
-  --canvas-dark: #030408;
-  --canvas-deep: #050814;
-  --cyan: #06b6d4;
-  --cyan-light: #22d3ee;
-  --blue: #2563eb;
-  --blue-light: #3b82f6;
-
-  --white: #f8fafc;
-  --body: #cbd5e1;
-  --muted: #8b98aa;
-
-  --line: rgba(255, 255, 255, 0.08);
-  --soft-line: rgba(6, 182, 212, 0.15);
-
-  --ease: cubic-bezier(0.16, 1, 0.3, 1);
-
-  position: relative;
-  width: 100%;
+.totem-page {
+  --page-bg: #101214;
+  --surface: #171a1d;
+  --text: #f1f3f4;
+  --muted: #aeb6bc;
+  --line: #353b40;
+  --accent: #9c1938;
   min-height: 100vh;
-
-  padding: clamp(110px, 12vw, 180px) 0 100px;
-
+  padding: 86px clamp(22px, 6vw, 92px) 32px;
   overflow: hidden;
-
-  color: var(--white);
-
+  color: var(--text);
   background:
-    radial-gradient(
-      circle at 15% 15%,
-      rgba(6, 182, 212, 0.12),
-      transparent 30%
-    ),
-    radial-gradient(
-      circle at 85% 55%,
-      rgba(37, 99, 235, 0.11),
-      transparent 32%
-    ),
-    linear-gradient(
-      135deg,
-      #020307 0%,
-      #050810 45%,
-      #03040a 100%
-    );
+    radial-gradient(ellipse at 86% 13%, rgba(156, 25, 56, 0.13), transparent 29%),
+    var(--page-bg);
+  font-family: Inter, "Helvetica Neue", Arial, sans-serif;
 }
 
-
-/* =========================================================
-   FONDO GEOMÉTRICO
-   ========================================================= */
-
-.diamond-grid-bright-background {
-  position: absolute;
-  inset: 0;
-
-  z-index: 0;
-
-  pointer-events: none;
-
-  background-image:
-    linear-gradient(
-      45deg,
-      transparent 48%,
-      rgba(6, 182, 212, 0.045) 49%,
-      rgba(6, 182, 212, 0.045) 51%,
-      transparent 52%
-    ),
-    linear-gradient(
-      -45deg,
-      transparent 48%,
-      rgba(37, 99, 235, 0.035) 49%,
-      rgba(37, 99, 235, 0.035) 51%,
-      transparent 52%
-    );
-
-  background-size: 90px 90px;
-
-  opacity: 0.8;
-}
-
-
-/* brillo central */
-
-.diamond-grid-bright-background::before {
-  content: "";
-
-  position: absolute;
-
-  width: 650px;
-  height: 650px;
-
-  left: 50%;
-  top: 20%;
-
-  transform: translate(-50%, -50%);
-
-  border-radius: 50%;
-
-  background:
-    radial-gradient(
-      circle,
-      rgba(6, 182, 212, 0.08) 0%,
-      rgba(37, 99, 235, 0.035) 35%,
-      transparent 70%
-    );
-
-  filter: blur(10px);
-}
-
-
-/* líneas diagonales */
-
-.diamond-grid-bright-background::after {
-  content: "";
-
-  position: absolute;
-
-  width: 900px;
-  height: 900px;
-
-  right: -450px;
-  top: 100px;
-
-  border: 1px solid rgba(6, 182, 212, 0.08);
-
-  transform: rotate(45deg);
-
-  box-shadow:
-    0 0 0 80px rgba(6, 182, 212, 0.018),
-    0 0 0 160px rgba(37, 99, 235, 0.014),
-    0 0 0 240px rgba(6, 182, 212, 0.01);
-}
-
-
-/* =========================================================
-   CONTENEDOR
-   ========================================================= */
-
-.container {
-  position: relative;
-
-  z-index: 3;
-
-  width: min(1380px, 100%);
-
+.page-shell {
+  width: min(100%, 1320px);
   margin: 0 auto;
-
-  padding: 0 clamp(24px, 5vw, 70px);
 }
 
-
-/* =========================================================
-   TÍTULO
-   ========================================================= */
-
-.heading {
-  position: relative;
-
-  width: fit-content;
-
-  margin: 0 0 clamp(70px, 9vw, 120px);
-
-  font-size: clamp(48px, 7vw, 96px);
-
-  line-height: 0.95;
-
-  font-weight: 900;
-
-  letter-spacing: -0.065em;
-
-  color: var(--white);
-}
-
-
-/* pequeño indicador */
-
-.heading::before {
-  content: "01 / NOSOTROS";
-
-  position: absolute;
-
-  left: 5px;
-  top: -32px;
-
-  font-size: 11px;
-
-  font-weight: 800;
-
-  letter-spacing: 4px;
-
-  color: var(--cyan);
-}
-
-
-/* línea decorativa */
-
-.heading::after {
-  content: "";
-
-  position: absolute;
-
-  width: 120px;
-  height: 5px;
-
-  left: 7px;
-  bottom: -25px;
-
-  background: linear-gradient(
-    90deg,
-    var(--cyan),
-    var(--blue),
-    transparent
-  );
-
-  transform: skewX(-35deg);
-}
-
-
-.heading span {
-  color: var(--cyan);
-
-  background: linear-gradient(
-    110deg,
-    #ffffff 0%,
-    var(--cyan-light) 55%,
-    var(--blue-light) 100%
-  );
-
-  -webkit-background-clip: text;
-  background-clip: text;
-
-  -webkit-text-fill-color: transparent;
-}
-
-
-/* =========================================================
-   FILAS
-   ========================================================= */
-
-.row {
-  position: relative;
-
-  display: grid;
-
-  grid-template-columns: minmax(0, 1.05fr) minmax(420px, 0.75fr);
-
+.page-topline,
+.chapter-label,
+.section-index,
+.visual-caption,
+.page-footer {
+  display: flex;
   align-items: center;
-
-  gap: clamp(50px, 7vw, 110px);
-
-  margin-bottom: clamp(110px, 14vw, 190px);
+  justify-content: space-between;
 }
 
-
-/* segunda fila invertida */
-
-.row:nth-of-type(2) {
-  grid-template-columns: minmax(420px, 0.75fr) minmax(0, 1.05fr);
-}
-
-
-/* =========================================================
-   TEXTO
-   ========================================================= */
-
-.content {
-  position: relative;
-
-  z-index: 4;
-
-  font-size: clamp(17px, 1.25vw, 20px);
-
-  line-height: 1.85;
-
-  color: var(--body);
-}
-
-
-.content::before {
-  content: "";
-
-  position: absolute;
-
-  left: -28px;
-  top: 8px;
-
-  width: 3px;
-  height: 70px;
-
-  background: linear-gradient(
-    to bottom,
-    var(--cyan),
-    transparent
-  );
-
-  opacity: 0.7;
-}
-
-
-.content p {
-  margin: 0 0 28px;
-
-  max-width: 720px;
-}
-
-
-.content p:last-of-type {
-  margin-bottom: 0;
-}
-
-
-/* =========================================================
-   DESTACADO FINAL
-   ========================================================= */
-
-.content p:last-of-type {
-  position: relative;
-
-  padding: 26px 30px;
-
-  color: var(--white);
-
-  background:
-    linear-gradient(
-      135deg,
-      rgba(6, 182, 212, 0.08),
-      rgba(37, 99, 235, 0.035)
-    );
-
-  border-left: 2px solid var(--cyan);
-
-  clip-path: polygon(
-    0 0,
-    calc(100% - 22px) 0,
-    100% 22px,
-    100% 100%,
-    0 100%
-  );
-
-  box-shadow:
-    inset 0 0 40px rgba(6, 182, 212, 0.025);
-}
-
-
-/* =========================================================
-   IMÁGENES — COMPOSICIÓN GEOMÉTRICA
-   ========================================================= */
-
-.image {
-  position: relative;
-
-  min-height: 440px;
-
-  display: flex;
-
-  align-items: center;
-  justify-content: center;
-}
-
-
-/* círculo detrás */
-
-.image::before {
-  content: "";
-
-  position: absolute;
-
-  width: 310px;
-  height: 310px;
-
-  border-radius: 50%;
-
-  border: 1px solid rgba(6, 182, 212, 0.18);
-
-  background:
-    radial-gradient(
-      circle,
-      rgba(6, 182, 212, 0.07),
-      transparent 68%
-    );
-
-  transform: translate(
-    35px,
-    -30px
-  );
-
-  transition:
-    transform 0.8s var(--ease),
-    border-color 0.8s var(--ease);
-}
-
-
-/* rombo */
-
-.image::after {
-  content: "";
-
-  position: absolute;
-
-  width: 130px;
-  height: 130px;
-
-  right: 2%;
-  bottom: 4%;
-
-  transform: rotate(45deg);
-
-  border: 1px solid rgba(37, 99, 235, 0.25);
-
-  background:
-    linear-gradient(
-      135deg,
-      rgba(37, 99, 235, 0.08),
-      transparent
-    );
-
-  z-index: 0;
-
-  transition:
-    transform 0.8s var(--ease);
-}
-
-
-/* =========================================================
-   IMAGEN REAL
-   ========================================================= */
-
-.image img {
-  position: relative;
-
-  z-index: 2;
-
-  display: block;
-
-  width: min(100%, 540px);
-
-  height: 410px;
-
-  object-fit: cover;
-
-  border: none;
-
-  border-radius: 0;
-
-  /*
-    Corte geométrico irregular
-  */
-
-  clip-path: polygon(
-    0 8%,
-    8% 0,
-    94% 0,
-    100% 8%,
-    100% 91%,
-    91% 100%,
-    7% 100%,
-    0 91%
-  );
-
-  /*
-    IMPORTANTE:
-    imágenes completamente a color
-  */
-
-  filter:
-    saturate(1.12)
-    contrast(1.03)
-    brightness(0.98);
-
-  box-shadow:
-    25px 25px 0 rgba(6, 182, 212, 0.08),
-    45px 45px 0 rgba(37, 99, 235, 0.035),
-    0 35px 90px rgba(0, 0, 0, 0.65);
-
-  transition:
-    transform 0.8s var(--ease),
-    filter 0.8s var(--ease),
-    box-shadow 0.8s var(--ease);
-}
-
-
-/* hover imagen */
-
-.image:hover img {
-  transform:
-    translate(
-      -8px,
-      -10px
-    )
-    scale(1.025);
-
-  filter:
-    saturate(1.2)
-    contrast(1.04)
-    brightness(1.03);
-
-  box-shadow:
-    35px 35px 0 rgba(6, 182, 212, 0.1),
-    55px 55px 0 rgba(37, 99, 235, 0.05),
-    0 45px 110px rgba(0, 0, 0, 0.75);
-}
-
-
-.image:hover::before {
-  transform:
-    translate(
-      20px,
-      -50px
-    )
-    scale(1.08);
-
-  border-color: rgba(6, 182, 212, 0.3);
-}
-
-
-.image:hover::after {
-  transform:
-    rotate(65deg)
-    translate(-10px, -10px);
-}
-
-
-/* =========================================================
-   SEGUNDA IMAGEN — OTRA COMPOSICIÓN
-   ========================================================= */
-
-.row:nth-of-type(2) .image img {
-  clip-path: polygon(
-    7% 0,
-    93% 0,
-    100% 9%,
-    100% 92%,
-    93% 100%,
-    7% 100%,
-    0 91%,
-    0 8%
-  );
-
-  box-shadow:
-    -25px 25px 0 rgba(37, 99, 235, 0.08),
-    -45px 45px 0 rgba(6, 182, 212, 0.035),
-    0 35px 90px rgba(0, 0, 0, 0.65);
-}
-
-
-.row:nth-of-type(2) .image::before {
-  transform:
-    translate(
-      -35px,
-      30px
-    );
-}
-
-
-.row:nth-of-type(2) .image::after {
-  left: 2%;
-  right: auto;
-  bottom: 4%;
-}
-
-
-/* =========================================================
-   DETALLES NUMÉRICOS / DECORATIVOS
-   ========================================================= */
-
-.row::before {
-  position: absolute;
-
-  font-family: monospace;
-
-  font-size: 10px;
-
-  letter-spacing: 3px;
-
-  color: rgba(255, 255, 255, 0.2);
-}
-
-
-.row:first-of-type::before {
-  content: "BETA / 01";
-
-  left: 0;
-  bottom: -55px;
-}
-
-
-.row:nth-of-type(2)::before {
-  content: "BETA / 02";
-
-  right: 0;
-  bottom: -55px;
-}
-
-
-/* =========================================================
-   VIDEO
-   ========================================================= */
-
-.video {
-  position: relative;
-
-  z-index: 4;
-
-  width: min(1300px, 100%);
-
-  margin: 50px auto 0;
-
-  padding:
-    clamp(70px, 9vw, 120px)
-    clamp(24px, 5vw, 60px);
-
-  text-align: center;
-
-  overflow: hidden;
-}
-
-
-/* figura gigante detrás */
-
-.video::before {
-  content: "";
-
-  position: absolute;
-
-  width: 600px;
-  height: 600px;
-
-  left: 50%;
-  top: 50%;
-
-  transform:
-    translate(-50%, -50%)
-    rotate(45deg);
-
-  border: 1px solid rgba(6, 182, 212, 0.08);
-
-  box-shadow:
-    0 0 0 100px rgba(6, 182, 212, 0.012),
-    0 0 0 200px rgba(37, 99, 235, 0.01);
-
-  pointer-events: none;
-}
-
-
-/* pequeño círculo */
-
-.video::after {
-  content: "";
-
-  position: absolute;
-
-  width: 180px;
-  height: 180px;
-
-  right: 4%;
-  top: 5%;
-
-  border-radius: 50%;
-
-  border: 1px solid rgba(37, 99, 235, 0.14);
-
-  pointer-events: none;
-}
-
-
-.video h2 {
-  position: relative;
-
-  z-index: 2;
-
-  margin: 0 0 45px;
-
-  font-size: clamp(30px, 4vw, 52px);
-
-  line-height: 1;
-
-  font-weight: 900;
-
-  letter-spacing: -0.045em;
-
-  color: var(--white);
-}
-
-
-.video h2::before {
-  content: "03 / PROCESO";
-
-  display: block;
-
-  margin-bottom: 18px;
-
-  font-family: monospace;
-
-  font-size: 10px;
-
-  letter-spacing: 4px;
-
-  color: var(--cyan);
-}
-
-
-/* =========================================================
-   CONTENEDOR DEL VIDEO
-   ========================================================= */
-
-.video .video-wrapper {
-  position: relative;
-
-  z-index: 2;
-
-  width: min(900px, 100%);
-
-  margin: 0 auto;
-
-  padding: 10px;
-
-  background:
-    linear-gradient(
-      135deg,
-      rgba(6, 182, 212, 0.18),
-      rgba(37, 99, 235, 0.08),
-      transparent
-    );
-
-  clip-path: polygon(
-    0 18px,
-    18px 0,
-    calc(100% - 18px) 0,
-    100% 18px,
-    100% calc(100% - 18px),
-    calc(100% - 18px) 100%,
-    18px 100%,
-    0 calc(100% - 18px)
-  );
-}
-
-
-.video video {
-  display: block;
-
-  width: 100%;
-
-  aspect-ratio: 16 / 9;
-
-  height: auto;
-
-  object-fit: cover;
-
-  border: none;
-
-  border-radius: 0;
-
-  background: #020307;
-
-  box-shadow:
-    0 35px 100px rgba(0, 0, 0, 0.8);
-
-  transition:
-    transform 0.7s var(--ease);
-}
-
-
-.video .video-wrapper:hover video {
-  transform: scale(1.012);
-}
-
-
-/* =========================================================
-   FOOTER
-   ========================================================= */
-
-.footer {
-  position: relative;
-
-  z-index: 5;
-
-  overflow: hidden;
-
-  padding: 90px 0 100px;
-
-  background:
-    linear-gradient(
-      135deg,
-      #020307,
-      #050810
-    );
-
-  border-top: 1px solid rgba(6, 182, 212, 0.1);
-}
-
-
-/* línea superior */
-
-.footer::before {
-  content: "";
-
-  position: absolute;
-
-  left: 0;
-  top: 0;
-
-  width: 45%;
-  height: 2px;
-
-  background:
-    linear-gradient(
-      90deg,
-      var(--cyan),
-      transparent
-    );
-}
-
-
-/* rombo decorativo */
-
-.footer::after {
-  content: "";
-
-  position: absolute;
-
-  width: 250px;
-  height: 250px;
-
-  right: -80px;
-  bottom: -130px;
-
-  transform: rotate(45deg);
-
-  border: 1px solid rgba(6, 182, 212, 0.08);
-}
-
-
-/* =========================================================
-   FOOTER ROW
-   ========================================================= */
-
-.footer-row {
-  position: relative;
-
-  z-index: 2;
-
-  display: grid;
-
-  grid-template-columns: 1fr auto;
-
-  align-items: end;
-
-  gap: 80px;
-
-  width: min(1380px, 100%);
-
-  margin: 0 auto;
-
-  padding: 0 clamp(24px, 5vw, 70px);
-}
-
-
-.footer-col:first-child {
-  position: relative;
-}
-
-
-.footer-col:first-child::before {
-  content: "BETA";
-
-  position: absolute;
-
-  left: -5px;
-  top: -45px;
-
-  font-family: monospace;
-
-  font-size: 10px;
-
-  letter-spacing: 5px;
-
-  color: var(--cyan);
-}
-
-
-/* =========================================================
-   FOOTER TEXT
-   ========================================================= */
-
-.footer h3 {
-  margin: 0 0 16px;
-
-  font-size: clamp(30px, 3vw, 44px);
-
-  line-height: 1;
-
-  font-weight: 900;
-
-  letter-spacing: -0.04em;
-
-  color: var(--white);
-}
-
-
-.footer-highlight {
-  margin: 0 0 12px !important;
-
-  font-size: 15px !important;
-
-  font-weight: 800;
-
-  letter-spacing: 0.5px;
-
-  color: var(--cyan) !important;
-}
-
-
-.footer p {
-  max-width: 500px;
-
-  margin: 0;
-
-  font-size: 14px;
-
-  line-height: 1.7;
-
+.page-topline {
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--line);
   color: var(--muted);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
 }
 
-
-/* =========================================================
-   REDES
-   ========================================================= */
-
-.footer-col:last-of-type {
-  display: flex;
-
-  flex-direction: column;
-
-  align-items: flex-end;
-
-  gap: 18px;
-}
-
-
-.footer-col:last-of-type h3 {
-  margin: 0;
-
-  font-size: 11px;
-
-  text-transform: uppercase;
-
-  letter-spacing: 4px;
-
-  color: var(--muted);
-}
-
-
-/* =========================================================
-   ICONOS SOCIALES
-   ========================================================= */
-
-.social-icons {
-  display: flex;
-
+.chapter-label {
+  justify-content: flex-start;
   gap: 10px;
 }
 
+.chapter-label i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 14px rgba(156, 25, 56, 0.8);
+}
 
-.social-icons a {
-  position: relative;
+.topline-index {
+  font-variant-numeric: tabular-nums;
+}
 
-  display: flex;
-
+.intro-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 0.86fr);
   align-items: center;
-  justify-content: center;
+  gap: clamp(42px, 8vw, 120px);
+  padding: clamp(58px, 9vw, 120px) 0 94px;
+}
 
-  width: 48px;
-  height: 48px;
+.intro-copy {
+  max-width: 650px;
+}
 
+.eyebrow,
+.section-index,
+.specs-label {
+  color: #d34a68;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2.4px;
+}
+
+.eyebrow {
+  margin: 0 0 20px;
+}
+
+.intro-copy h1,
+.section-heading h2 {
+  margin: 0;
+  font-size: clamp(38px, 6.1vw, 78px);
+  font-weight: 850;
+  letter-spacing: -0.055em;
+  line-height: 0.98;
+  text-transform: uppercase;
+}
+
+.intro-copy h1 span,
+.section-heading h2 span {
   color: var(--muted);
-
-  background:
-    rgba(255, 255, 255, 0.025);
-
-  border: 1px solid rgba(255, 255, 255, 0.07);
-
-  text-decoration: none;
-
-  clip-path: polygon(
-    0 7px,
-    7px 0,
-    calc(100% - 7px) 0,
-    100% 7px,
-    100% calc(100% - 7px),
-    calc(100% - 7px) 100%,
-    7px 100%,
-    0 calc(100% - 7px)
-  );
-
-  transition:
-    color 0.35s var(--ease),
-    background 0.35s var(--ease),
-    transform 0.35s var(--ease),
-    border-color 0.35s var(--ease);
 }
 
-
-.social-icons a:hover {
-  color: white;
-
-  background:
-    linear-gradient(
-      135deg,
-      var(--cyan),
-      var(--blue)
-    );
-
-  border-color: transparent;
-
-  transform:
-    translateY(-7px)
-    rotate(-2deg);
-
-  box-shadow:
-    0 18px 35px rgba(6, 182, 212, 0.2);
+.intro-copy > p:not(.eyebrow) {
+  max-width: 620px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.8;
 }
 
-
-.svg-icon {
-  width: 17px;
-  height: 17px;
-
-  fill: currentColor;
+.intro-copy > p:nth-of-type(2) {
+  margin-top: 30px;
 }
 
-
-/* =========================================================
-   WHATSAPP
-   ========================================================= */
-
-.whatsapp-floating-btn {
-  position: fixed;
-
-  right: 28px;
-  bottom: 28px;
-
-  z-index: 9999;
-
-  width: 62px;
-  height: 62px;
-
-  display: flex;
-
-  align-items: center;
-  justify-content: center;
-
-  background: #25d366;
-
-  border-radius: 50%;
-
-  text-decoration: none;
-
-  box-shadow:
-    0 10px 30px rgba(37, 211, 102, 0.3);
-
-  transition:
-    transform 0.35s var(--ease),
-    box-shadow 0.35s var(--ease);
-}
-
-
-.whatsapp-floating-btn:hover {
-  transform: scale(1.1);
-
-  box-shadow:
-    0 15px 45px rgba(37, 211, 102, 0.45);
-}
-
-
-.whatsapp-icon {
+.intro-visual {
   position: relative;
-
-  z-index: 3;
-
-  width: 31px;
-  height: 31px;
-
-  fill: white;
+  min-height: 440px;
+  padding: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  background: linear-gradient(140deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.015));
 }
 
-
-.pulse-ring {
+.intro-visual::before {
   position: absolute;
+  z-index: 0;
+  inset: -18px 22px 22px -18px;
+  border: 1px solid rgba(156, 25, 56, 0.65);
+  content: "";
+}
 
-  inset: 0;
-
+.intro-visual img {
+  position: relative;
   z-index: 1;
-
-  border-radius: 50%;
-
-  background: #25d366;
-
-  animation:
-    whatsapp-pulse 2.2s infinite;
+  display: block;
+  width: 100%;
+  height: 440px;
+  object-fit: cover;
+  background: var(--surface);
 }
 
-
-@keyframes whatsapp-pulse {
-
-  0% {
-    transform: scale(1);
-    opacity: 0.55;
-  }
-
-  70% {
-    transform: scale(1.55);
-    opacity: 0;
-  }
-
-  100% {
-    transform: scale(1.55);
-    opacity: 0;
-  }
-
+.visual-caption {
+  position: absolute;
+  z-index: 2;
+  right: 12px;
+  bottom: 12px;
+  left: 12px;
+  padding: 16px 18px;
+  color: white;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.88));
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
 }
 
+.visual-caption b {
+  color: #e36a82;
+}
 
-/* =========================================================
-   RESPONSIVE — TABLET
-   ========================================================= */
+.visual-mark {
+  position: absolute;
+  z-index: 2;
+  top: -34px;
+  right: -14px;
+  color: rgba(255, 255, 255, 0.12);
+  font-size: 72px;
+  font-weight: 900;
+  letter-spacing: -8px;
+}
 
-@media (max-width: 1050px) {
+.quote-band {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin: 0 0 108px;
+  padding: 35px clamp(24px, 5vw, 70px);
+  border-left: 3px solid var(--accent);
+  background: linear-gradient(100deg, #1a1d20, rgba(23, 26, 29, 0.35));
+}
 
-  .row,
-  .row:nth-of-type(2) {
+.quote-mark {
+  color: var(--accent);
+  font-family: Georgia, serif;
+  font-size: 72px;
+  line-height: 0.7;
+}
+
+.quote-copy {
+  max-width: 880px;
+}
+
+.quote-label {
+  display: block;
+  margin-bottom: 12px;
+  color: #d34a68;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.quote-copy p {
+  margin: 0;
+  font-size: clamp(19px, 2.6vw, 30px);
+  font-weight: 650;
+  line-height: 1.42;
+}
+
+.quote-rule {
+  width: 44px;
+  height: 1px;
+  margin-left: auto;
+  background: #d34a68;
+}
+
+.specs-section,
+.applications-section,
+.gallery-section,
+.video-section {
+  padding-bottom: 112px;
+}
+
+.section-heading {
+  margin-bottom: 34px;
+}
+
+.section-index {
+  display: block;
+  margin-bottom: 16px;
+  font-size: 10px;
+}
+
+.section-heading h2 {
+  max-width: 900px;
+  font-size: clamp(32px, 4.7vw, 58px);
+}
+
+.specs-card {
+  display: grid;
+  grid-template-columns: 0.78fr 1.22fr;
+  border: 1px solid var(--line);
+  background: linear-gradient(125deg, #191c1f, #131517);
+}
+
+.specs-feature {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 370px;
+  padding: clamp(28px, 5vw, 64px);
+  border-right: 1px solid var(--line);
+  background:
+    linear-gradient(0deg, rgba(10, 11, 12, 0.85), rgba(10, 11, 12, 0.15)),
+    url("/imagenes/totem4.jpeg") center 35% / cover;
+}
+
+.specs-feature h3 {
+  max-width: 390px;
+  margin: 14px 0 0;
+  font-size: clamp(28px, 3.6vw, 46px);
+  line-height: 1.07;
+}
+
+.specs-feature h3 span {
+  color: #d4d9dc;
+}
+
+.specs-details {
+  padding: clamp(28px, 4.5vw, 58px);
+}
+
+.specs-details h3 {
+  margin: 0 0 24px;
+  font-size: 18px;
+}
+
+.specs-details dl {
+  margin: 0;
+}
+
+.specs-details dl > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+}
+
+.specs-details dt {
+  color: var(--muted);
+}
+
+.specs-details dd {
+  margin: 0;
+  font-weight: 700;
+  text-align: right;
+}
+
+.applications-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+
+.application-card {
+  min-height: 190px;
+  padding: 26px 28px;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.015);
+  transition: background 180ms ease, transform 180ms ease;
+}
+
+.application-card:hover {
+  transform: translateY(-3px);
+  background: rgba(156, 25, 56, 0.11);
+}
+
+.application-number {
+  color: #d34a68;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.application-card h3 {
+  margin: 24px 0 9px;
+  font-size: 17px;
+}
+
+.application-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.gallery-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.gallery-heading > p {
+  max-width: 340px;
+  margin: 0 0 6px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.image-gallery {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.gallery-image {
+  position: relative;
+  grid-column: span 2;
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.gallery-image:nth-child(4) {
+  grid-column: 2 / span 2;
+}
+
+.gallery-image img {
+  display: block;
+  width: 100%;
+  height: clamp(210px, 26vw, 340px);
+  object-fit: cover;
+  transition: transform 350ms ease;
+}
+
+.gallery-image:hover img {
+  transform: scale(1.035);
+}
+
+.gallery-image figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 13px 15px;
+  color: var(--muted);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.gallery-image figcaption span:first-child {
+  color: var(--text);
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.video-card {
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.video-card video {
+  display: block;
+  width: 100%;
+  max-height: 480px;
+  aspect-ratio: 16 / 10;
+  background: #090a0b;
+  object-fit: cover;
+}
+
+.video-card h3 {
+  margin: 16px 5px 5px;
+  font-size: 13px;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.page-footer {
+  padding: 20px 0 4px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+}
+
+@media (max-width: 850px) {
+  .intro-section {
     grid-template-columns: 1fr;
-
-    gap: 55px;
-
-    margin-bottom: 110px;
+    gap: 48px;
   }
 
-
-  .row:nth-of-type(2) {
-    display: grid;
+  .intro-visual {
+    width: min(100% - 18px, 580px);
+    min-height: 0;
+    margin-left: 18px;
   }
 
-
-  .content {
-    order: 1;
-
-    font-size: 17px;
+  .intro-visual img {
+    height: min(68vw, 440px);
   }
 
-
-  .image {
-    order: 2;
-
-    min-height: 430px;
-  }
-
-
-  .image img {
-    width: min(100%, 650px);
-
-    height: 440px;
-  }
-
-
-  .row:nth-of-type(2) .image {
-    order: 2;
-  }
-
-
-  .row:nth-of-type(2) .content {
-    order: 1;
-  }
-
-
-  .footer-row {
+  .specs-card {
     grid-template-columns: 1fr;
-
-    align-items: center;
-
-    text-align: center;
   }
 
-
-  .footer-col:last-of-type {
-    align-items: center;
+  .specs-feature {
+    min-height: 280px;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
   }
 
-
-  .footer-col:first-child::before {
-    left: 50%;
-
-    transform: translateX(-50%);
+  .applications-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-
-  .footer p {
-    margin-left: auto;
-    margin-right: auto;
+  .gallery-image:nth-child(4) {
+    grid-column: span 2;
   }
-
 }
 
-
-/* =========================================================
-   RESPONSIVE — MOBILE
-   ========================================================= */
-
-@media (max-width: 700px) {
-
-  .about {
-    padding-top: 110px;
-    padding-bottom: 60px;
+@media (max-width: 560px) {
+  .totem-page {
+    padding: 76px 20px 24px;
   }
 
-
-  .container {
-    padding-left: 22px;
-    padding-right: 22px;
+  .topline-index {
+    display: none;
   }
 
-
-  .heading {
-    font-size: clamp(48px, 15vw, 72px);
-
-    margin-bottom: 80px;
+  .page-topline {
+    justify-content: flex-start;
   }
 
-
-  .heading::before {
-    font-size: 9px;
-
-    letter-spacing: 3px;
+  .intro-section {
+    padding: 54px 0 68px;
   }
 
-
-  .heading::after {
-    width: 85px;
-
-    bottom: -20px;
+  .intro-copy h1 {
+    font-size: clamp(38px, 12vw, 58px);
   }
 
-
-  .row,
-  .row:nth-of-type(2) {
-    gap: 35px;
-
-    margin-bottom: 90px;
+  .intro-copy > p:not(.eyebrow) {
+    font-size: 14px;
   }
 
-
-  .content {
-    font-size: 17px;
-
-    line-height: 1.75;
+  .intro-visual img {
+    height: 320px;
   }
 
-
-  .content::before {
-    left: -12px;
+  .quote-band {
+    gap: 14px;
+    margin-bottom: 78px;
+    padding: 26px 18px;
   }
 
-
-  .content p {
-    margin-bottom: 24px;
+  .quote-mark {
+    font-size: 48px;
   }
 
+  .quote-rule {
+    display: none;
+  }
 
-  .content p:last-of-type {
+  .specs-section,
+  .applications-section,
+  .gallery-section,
+  .video-section {
+    padding-bottom: 78px;
+  }
+
+  .specs-feature {
+    min-height: 240px;
+    padding: 25px;
+  }
+
+  .specs-details {
+    padding: 24px 20px;
+  }
+
+  .specs-details dl > div {
+    gap: 12px;
+    font-size: 12px;
+  }
+
+  .applications-grid,
+  .video-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .application-card {
+    min-height: 0;
     padding: 22px;
   }
 
-
-  .image {
-    min-height: 320px;
+  .application-card h3 {
+    margin-top: 15px;
   }
 
-
-  .image img,
-  .row:nth-of-type(2) .image img {
-    width: 100%;
-
-    height: 310px;
-
-    box-shadow:
-      15px 15px 0 rgba(6, 182, 212, 0.08),
-      25px 25px 0 rgba(37, 99, 235, 0.035),
-      0 25px 60px rgba(0, 0, 0, 0.65);
+  .gallery-heading {
+    display: block;
   }
 
+  .gallery-heading > p {
+    margin-top: 16px;
+  }
 
-  .image::before {
-    width: 220px;
+  .image-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .gallery-image,
+  .gallery-image:nth-child(4) {
+    grid-column: span 1;
+  }
+
+  .gallery-image:nth-child(5) {
+    grid-column: 1 / -1;
+  }
+
+  .gallery-image img {
     height: 220px;
   }
 
-
-  .image::after {
-    width: 80px;
-    height: 80px;
-  }
-
-
-  .video {
-    padding:
-      70px 20px
-      80px;
-  }
-
-
-  .video h2 {
-    font-size: 32px;
-
-    margin-bottom: 32px;
-  }
-
-
-  .video .video-wrapper {
-    padding: 6px;
-  }
-
-
-  .footer {
-    padding: 75px 0 90px;
-  }
-
-
-  .footer-row {
-    padding-left: 22px;
-    padding-right: 22px;
-  }
-
-
-  .footer h3 {
-    font-size: 32px;
-  }
-
-
-  .social-icons a {
-    width: 45px;
-    height: 45px;
-  }
-
-
-  .whatsapp-floating-btn {
-    width: 56px;
-    height: 56px;
-
-    right: 18px;
-    bottom: 18px;
-  }
-
-
-  .whatsapp-icon {
-    width: 27px;
-    height: 27px;
-  }
-
-}
-
-
-/* =========================================================
-   MOBILE PEQUEÑO
-   ========================================================= */
-
-@media (max-width: 430px) {
-
-  .heading {
-    font-size: 44px;
-  }
-
-
-  .content {
-    font-size: 16px;
-  }
-
-
-  .image {
-    min-height: 280px;
-  }
-
-
-  .image img,
-  .row:nth-of-type(2) .image img {
+  .gallery-image:nth-child(5) img {
     height: 270px;
   }
 
-
-  .video h2 {
-    font-size: 28px;
+  .gallery-image figcaption {
+    display: block;
+    padding: 10px;
+    font-size: 8px;
   }
 
+  .gallery-image figcaption span {
+    display: block;
+  }
+
+  .gallery-image figcaption span + span {
+    margin-top: 6px;
+  }
+
+  .page-footer {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
 }
-
-
-/* =========================================================
-   REDUCCIÓN DE MOVIMIENTO
-   ========================================================= */
 
 @media (prefers-reduced-motion: reduce) {
-
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-
-    animation-iteration-count: 1 !important;
-
-    scroll-behavior: auto !important;
-
-    transition-duration: 0.01ms !important;
+  .application-card,
+  .gallery-image img {
+    transition: none;
   }
-
 }
-
 </style>

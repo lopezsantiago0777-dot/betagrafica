@@ -25,9 +25,17 @@
             </RouterLink>
           </li>
 
+          
+
           <li>
             <RouterLink to="/beta" @click="closeMenu">
               Beta Gráfica
+            </RouterLink>
+          </li>
+
+          <li>
+            <RouterLink to="/sobre-nosotros" @click="closeMenu">
+              Totems Digitales
             </RouterLink>
           </li>
 
