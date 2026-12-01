@@ -263,27 +263,8 @@
             <div class="history-image">
 
               <picture>
-
-                <source
-                  type="image/avif"
-                  srcset="
-                    /imagenes/equipoV-400.avif 400w,
-                    /imagenes/equipoV-800.avif 800w,
-                    /imagenes/equipoV-1200.avif 1200w
-                  "
-                />
-
-                <source
-                  type="image/webp"
-                  srcset="
-                    /imagenes/equipoV-400.webp 400w,
-                    /imagenes/equipoV-800.webp 800w,
-                    /imagenes/equipoV-1200.webp 1200w
-                  "
-                />
-
                 <img
-                  src="/imagenes/equipoV.jpg"
+                  src="/imagenes/frentebeta.jpeg"
                   alt="Equipamiento Roland"
                   loading="lazy"
                 />
